@@ -57,3 +57,4 @@ Nov 2 2020 Arlington .NET / Nick Escalona
 ### test
 * at least 10 test methods
 * focus on unit testing business logic; testing the console app is very low priority
+* do proper TDD for at least one class in the app
