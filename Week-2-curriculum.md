@@ -43,6 +43,6 @@
 - Design Techniques
 (Repository-Pattern)
 
+--
 
--
 pushed to next week: EF Code-First Approach, Lazy Loading, Explicit Loading
