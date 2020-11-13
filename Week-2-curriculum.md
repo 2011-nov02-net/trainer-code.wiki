@@ -35,10 +35,14 @@
 - ORM
 (Entity Framework)
 - EF model
-(Code-First Approach, Database-First Approach, DbContext, DbSet)
+(Database-First Approach, DbContext, DbSet)
 - EF querying
-(Eager Loading, Lazy Loading, Explicit Loading, LINQ, Deferred Execution)
+(Eager Loading, LINQ, Deferred Execution)
 - EF saving
 (Tracking, SaveChanges)
 - Design Techniques
 (Repository-Pattern)
+
+
+-
+pushed to next week: EF Code-First Approach, Lazy Loading, Explicit Loading
