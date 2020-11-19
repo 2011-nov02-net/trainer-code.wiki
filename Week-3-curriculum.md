@@ -35,19 +35,23 @@
     (Singleton, Scoped, Transient, FromServices)
 
 ---
-EF code-first (with migrations) (edited) 
+
+EF code-first (with migrations)
 EF lazy loading
 testing with EF
 testing with Moq
 git branching, merging, workflows
 git merge resolution
+
 ---
+
 not pushed to next week
 - TempData
 - Attribute routing
 - Partial views
 - Filters (Authorization, Exception, Resource, Action, Result)
 - Testing (Mock, Moq, integration testing)
+
 ---
 
 HTML: https://developer.mozilla.org/en-US/docs/Web/HTML
