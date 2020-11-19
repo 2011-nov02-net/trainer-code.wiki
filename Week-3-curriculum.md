@@ -36,12 +36,12 @@
 
 ---
 
-EF code-first (with migrations)
-EF lazy loading
-testing with EF
-testing with Moq
-git branching, merging, workflows
-git merge resolution
+- EF code-first (with migrations)
+- EF lazy loading
+- testing with EF
+- testing with Moq
+- git branching, merging, workflows
+- git merge resolution
 
 ---
 
