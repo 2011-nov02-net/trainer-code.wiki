@@ -35,7 +35,14 @@
     (Singleton, Scoped, Transient, FromServices)
 
 ---
-pushed to next week
+EF code-first (with migrations) (edited) 
+EF lazy loading
+testing with EF
+testing with Moq
+git branching, merging, workflows
+git merge resolution
+---
+not pushed to next week
 - TempData
 - Attribute routing
 - Partial views
