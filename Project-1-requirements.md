@@ -13,7 +13,7 @@ Nov 2 2020 Arlington .NET / Nick Escalona
 * exception handling
 * CSRF prevention [new]
 * persistent data; no prices, customers, order history, etc. hardcoded in C#
-* logging of exceptions, EF SQL commands, and other events to a file [newly required]
+* logging of exceptions, EF SQL commands, and other events [newly required]
 * (optional: order history can be sorted by earliest, latest, cheapest, most expensive)
 * (optional: get a suggested order for a customer based on his order history)
 * (optional: display some statistics based on order history)
