@@ -17,7 +17,7 @@
 - Azure
     - VM, SQL DB, App Service
     - Storage
-    - Active Directory, Cosmos DB, AKS
+    - Active Directory, Cosmos DB, Key Vault
 - .NET deployment
     - publish, local IIS, Azure App Service
 - Azure DevOps
