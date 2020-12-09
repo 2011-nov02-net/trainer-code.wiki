@@ -1,0 +1,39 @@
+- service-oriented architecture
+    - patterns, principles, endpoint, contract
+- SOAP
+    - envelope, header, body, XML, XML Schema
+    - WSDL
+        - port, binding, portType, operation
+    - implementation
+        - WCF, address, binding, contract, attributes
+- REST
+    - uniform interface, client-server, stateless, cacheable, layered, code-on-demand
+    - HTTP
+        - methods, safe, idempotent, status codes, request headers, response headers
+    - implementation
+        - ASP.NET Core, HttpClient
+        - JSON, XML, content negotiation, IActionResult types, custom formatter
+- security
+    - authentication, authorization
+- JavaScript
+    - ES5, ES6, types, scopes, truthy/falsy, loose equality, JSON, prototypes
+    - functions
+        - arrow, callback, closure, IIFE
+
+---
+
+- WSDL
+  - https://www.guru99.com/wsdl-web-services-description-language.html
+- HTTP
+  - https://developer.mozilla.org/en-US/docs/Web/HTTP
+- REST conceptual
+  - https://martinfowler.com/articles/richardsonMaturityModel.html
+  - https://restfulapi.net/
+- REST implementation in ASP.NET Core:
+  - https://docs.microsoft.com/en-us/aspnet/core/web-api
+  - https://docs.microsoft.com/en-us/azure/architecture/best-practices/api-design
+  - https://docs.microsoft.com/en-us/azure/architecture/best-practices/api-implementation
+- SOAP vs REST
+  - https://octoperf.com/blog/2018/03/26/soap-vs-rest/
+- Swagger implementation with ASP.NET Core
+  - https://docs.microsoft.com/en-us/aspnet/core/tutorials/getting-started-with-swashbuckle
