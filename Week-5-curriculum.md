@@ -37,3 +37,6 @@
   - https://octoperf.com/blog/2018/03/26/soap-vs-rest/
 - Swagger implementation with ASP.NET Core
   - https://docs.microsoft.com/en-us/aspnet/core/tutorials/getting-started-with-swashbuckle
+- JavaScript
+  - https://developer.mozilla.org/en-US/docs/Web/JavaScript
+  - https://javascript.info/
